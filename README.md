@@ -26,4 +26,4 @@ This project identifies duplicate data and prevents redundant records from being
 - REDUNDANT → Duplicate Data Detected
 
 ## Author
-Mahalakshmi
+V.V.K. Mahalakshmi
